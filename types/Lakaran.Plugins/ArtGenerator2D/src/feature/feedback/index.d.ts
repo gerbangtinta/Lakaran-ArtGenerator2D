@@ -1,0 +1,2 @@
+export { detectFakeSilhouetteBlobs, detectJointLimitViolations, detectOverexposure, detectProxyLeaks, detectRawSynthAudio, detectScaleJump, detectSlideshowStatic, runDeterministicChecks, silhouetteIoU, type DeterministicCheckOptions, type DeterministicFault, type DeterministicFaultKind, } from './checks';
+export { runFeedbackLoop, type CriticInput, type CriticIssue, type CriticReport, type FeedbackLoopOptions, type FeedbackLoopResult, type FeedbackRoundRecord, type PatchProposer, type VisualCritic, } from './loop';

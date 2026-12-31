@@ -1,0 +1,49 @@
+{
+  "name": "@lakaran/art-generator-2d",
+  "version": "0.2.3-a",
+  "private": false,
+  "type": "module",
+  "description": "Lakaran ArtGenerator2D — headless procedural 2D studio for images, motion graphics, animation, and video with audio. Built for AI agents (Claude Code, Codex, Antigravity) and CLI workflows.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./looks": {
+      "types": "./dist/looks.d.ts",
+      "default": "./dist/looks.js"
+    }
+  },
+  "bin": {
+    "lakaran-render": "./bin/render.mjs",
+    "lakaran-feedback": "./bin/feedback.mjs",
+    "lakaran-probe": "./bin/probe.mjs",
+    "lakaran-segment": "./bin/segment.mjs"
+  },
+  "files": [
+    "dist",
+    "types",
+    "bin",
+    "api",
+    "LICENSES",
+    "THIRD-PARTY-NOTICES.md",
+    "SKILL.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "README.md"
+  ],
+  "dependencies": {
+    "@dimforge/rapier2d-compat": "^0.21.0",
+    "clipper2-js": "^1.2.4",
+    "mediabunny": "^1.66.8",
+    "mp4-muxer": "^5.2.2",
+    "pixi.js": "^8.22.0",
+    "playwright": "^1.56.0",
+    "webm-muxer": "^5.1.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
